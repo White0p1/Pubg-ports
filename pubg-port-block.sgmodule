@@ -1,0 +1,11 @@
+#!name = PUBG Port Block
+#!desc = Block specific ports for PUBG Mobile (com.tencent.ig) only
+
+[Script]
+pubg-port-block = type=generic,timeout=10,script-path=https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/pubg-port-block.js,requires-body=false
+
+[Rule]
+# add domain/IP rules here if needed later
+
+[MITM]
+# leave empty unless need SNI/domain inspect
